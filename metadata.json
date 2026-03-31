@@ -1,0 +1,5 @@
+{
+  "name": "SafeRoute AI – Intelligent Mobility Assistant",
+  "description": "An AI-powered mobility assistant that suggests the safest and most efficient routes based on real-time factors, traffic predictions, and safety scores.",
+  "requestFramePermissions": ["geolocation"]
+}
